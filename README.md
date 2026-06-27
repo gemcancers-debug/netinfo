@@ -2,7 +2,7 @@
 
 A simple and fast command-line tool to get your public IP address and detailed internet connection information.
 
-**Developed by Hamed Farifteh**
+**Developed by Hamed Farifteh** حامد فریفته
 
 ## Features
 - Public IP address
